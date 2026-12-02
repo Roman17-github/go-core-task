@@ -8,7 +8,6 @@ import (
 func TestIntersection(t *testing.T) {
 	a := []int{65, 3, 58, 678, 64}
 	b := []int{64, 2, 3, 43}
-
 	expected := []int{3, 64}
 
 	hasIntersection, result := interSection(a, b)
@@ -25,7 +24,6 @@ func TestIntersection(t *testing.T) {
 func TestIntersectionNoMatches(t *testing.T) {
 	a := []int{1, 2, 3}
 	b := []int{4, 5, 6}
-
 	expected := []int{}
 
 	hasIntersection, result := interSection(a, b)
@@ -42,7 +40,6 @@ func TestIntersectionNoMatches(t *testing.T) {
 func TestIntersectionEmptyFirstSlice(t *testing.T) {
 	a := []int{}
 	b := []int{1, 2, 3}
-
 	expected := []int{}
 
 	hasIntersection, result := interSection(a, b)
@@ -59,7 +56,6 @@ func TestIntersectionEmptyFirstSlice(t *testing.T) {
 func TestIntersectionEmptySecondSlice(t *testing.T) {
 	a := []int{1, 2, 3}
 	b := []int{}
-
 	expected := []int{}
 
 	hasIntersection, result := interSection(a, b)
@@ -76,7 +72,6 @@ func TestIntersectionEmptySecondSlice(t *testing.T) {
 func TestIntersectionBothEmpty(t *testing.T) {
 	a := []int{}
 	b := []int{}
-
 	expected := []int{}
 
 	hasIntersection, result := interSection(a, b)
@@ -93,7 +88,6 @@ func TestIntersectionBothEmpty(t *testing.T) {
 func TestIntersectionIdenticalSlices(t *testing.T) {
 	a := []int{1, 2, 3}
 	b := []int{1, 2, 3}
-
 	expected := []int{1, 2, 3}
 
 	hasIntersection, result := interSection(a, b)
@@ -110,7 +104,6 @@ func TestIntersectionIdenticalSlices(t *testing.T) {
 func TestIntersectionDuplicates(t *testing.T) {
 	a := []int{1, 2, 2, 3, 3}
 	b := []int{2, 3, 3, 4}
-
 	expected := []int{2, 3}
 
 	hasIntersection, result := interSection(a, b)
@@ -127,7 +120,6 @@ func TestIntersectionDuplicates(t *testing.T) {
 func TestIntersectionNegativeNumbers(t *testing.T) {
 	a := []int{-5, 0, 10, -20}
 	b := []int{0, -20, 30}
-
 	expected := []int{0, -20}
 
 	hasIntersection, result := interSection(a, b)

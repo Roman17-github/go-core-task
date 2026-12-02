@@ -20,7 +20,6 @@ func TestConvertToString(t *testing.T) {
 
 func TestHashWithSalt(t *testing.T) {
 	input := []rune("HelloWorld")
-
 	result := hashWithSalt(input)
 
 	if len(result) != 64 {
@@ -34,9 +33,7 @@ func TestHashWithSalt(t *testing.T) {
 
 func TestStringToRunes(t *testing.T) {
 	input := "Golang"
-
 	result := stringToRunes(input)
-
 	expected := []rune("Golang")
 
 	if string(result) != string(expected) {
@@ -46,7 +43,6 @@ func TestStringToRunes(t *testing.T) {
 
 func TestStringToRunesUnicode(t *testing.T) {
 	input := "Привет"
-
 	result := stringToRunes(input)
 
 	if string(result) != input {

@@ -14,17 +14,13 @@ type customWaitGroup struct {
 
 func main() {
 	wg := NewCustomWaitGroup()
-
 	wg.Add(3)
 
 	for i := 1; i <= 3; i++ {
 		go func(id int) {
 			defer wg.Done()
-
 			fmt.Println("Горутина", id, "начала работу")
-
 			time.Sleep(time.Second)
-
 			fmt.Println("Горутина", id, "завершилась")
 		}(i)
 	}
@@ -42,9 +38,9 @@ func NewCustomWaitGroup() *customWaitGroup {
 func (wg *customWaitGroup) Add(delta int) {
 	wg.mutex.Lock()
 	defer wg.mutex.Unlock()
-
 	wg.counter += delta
 }
+
 func (wg *customWaitGroup) Done() {
 	wg.mutex.Lock()
 	wg.counter--

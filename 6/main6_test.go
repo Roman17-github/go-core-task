@@ -1,11 +1,9 @@
-
 package main
 
 import "testing"
 
 func TestGenerateRandomNumbers(t *testing.T) {
 	count := 10
-
 	ch := generateRandomNumbers(count)
 
 	generatedCount := 0
@@ -36,7 +34,6 @@ func TestUnbufferedChannel(t *testing.T) {
 
 func TestGenerateZeroNumbers(t *testing.T) {
 	ch := generateRandomNumbers(0)
-
 	generatedCount := 0
 
 	for range ch {
@@ -50,7 +47,6 @@ func TestGenerateZeroNumbers(t *testing.T) {
 
 func TestGenerateNegativeCount(t *testing.T) {
 	ch := generateRandomNumbers(-5)
-
 	generatedCount := 0
 
 	for range ch {

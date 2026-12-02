@@ -21,9 +21,7 @@ func TestGenerateSlice(t *testing.T) {
 
 func TestSliceExample(t *testing.T) {
 	input := []int{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
-
 	expected := []int{2, 4, 6, 8, 10}
-
 	result := sliceExample(input)
 
 	if !reflect.DeepEqual(result, expected) {
@@ -37,9 +35,7 @@ func TestSliceExample(t *testing.T) {
 
 func TestAddElements(t *testing.T) {
 	input := []int{1, 2, 3, 4, 5}
-
 	expected := []int{1, 2, 3, 4, 5, 100}
-
 	result := addElements(input, 100)
 
 	if !reflect.DeepEqual(result, expected) {
@@ -53,7 +49,6 @@ func TestAddElements(t *testing.T) {
 
 func TestCopySlice(t *testing.T) {
 	original := []int{1, 2, 3, 4, 5}
-
 	copied := copySlice(original)
 
 	if !reflect.DeepEqual(original, copied) {
@@ -69,9 +64,7 @@ func TestCopySlice(t *testing.T) {
 
 func TestRemoveElement(t *testing.T) {
 	input := []int{10, 20, 30, 40, 50}
-
 	expected := []int{10, 20, 40, 50}
-
 	result := removeElement(input, 2)
 
 	if !reflect.DeepEqual(result, expected) {
@@ -85,9 +78,7 @@ func TestRemoveElement(t *testing.T) {
 
 func TestRemoveFirstElement(t *testing.T) {
 	input := []int{10, 20, 30}
-
 	expected := []int{20, 30}
-
 	result := removeElement(input, 0)
 
 	if !reflect.DeepEqual(result, expected) {
@@ -97,9 +88,7 @@ func TestRemoveFirstElement(t *testing.T) {
 
 func TestRemoveLastElement(t *testing.T) {
 	input := []int{10, 20, 30}
-
 	expected := []int{10, 20}
-
 	result := removeElement(input, 2)
 
 	if !reflect.DeepEqual(result, expected) {
@@ -109,7 +98,6 @@ func TestRemoveLastElement(t *testing.T) {
 
 func TestRemoveInvalidIndex(t *testing.T) {
 	input := []int{10, 20, 30}
-
 	result := removeElement(input, 10)
 
 	if !reflect.DeepEqual(result, input) {

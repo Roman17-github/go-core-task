@@ -7,7 +7,6 @@ import (
 
 func TestMyWaitGroup(t *testing.T) {
 	wg := NewCustomWaitGroup()
-
 	wg.Add(3)
 
 	for i := 0; i < 3; i++ {
@@ -23,15 +22,12 @@ func TestMyWaitGroup(t *testing.T) {
 
 func TestMyWaitGroupWithoutGoroutines(t *testing.T) {
 	wg := NewCustomWaitGroup()
-
 	wg.Wait()
 }
 
 func TestMyWaitGroupWaitsForGoroutines(t *testing.T) {
 	wg := NewCustomWaitGroup()
-
 	wg.Add(1)
-
 	done := make(chan struct{})
 
 	go func() {
@@ -53,9 +49,7 @@ func TestMyWaitGroupWaitsForGoroutines(t *testing.T) {
 
 func TestMyWaitGroupMultipleGoroutines(t *testing.T) {
 	wg := NewCustomWaitGroup()
-
 	const goroutinesCount = 5
-
 	wg.Add(goroutinesCount)
 
 	for i := 0; i < goroutinesCount; i++ {

@@ -47,7 +47,6 @@ func TestDifferenceEmptyFirstSlice(t *testing.T) {
 func TestDifferenceIdenticalSlices(t *testing.T) {
 	slice1 := []string{"apple", "banana"}
 	slice2 := []string{"apple", "banana"}
-
 	expected := []string{}
 
 	result := difference(slice1, slice2)
@@ -60,7 +59,6 @@ func TestDifferenceIdenticalSlices(t *testing.T) {
 func TestDifferenceNoCommonElements(t *testing.T) {
 	slice1 := []string{"apple", "banana"}
 	slice2 := []string{"cherry", "date"}
-
 	expected := []string{"apple", "banana"}
 
 	result := difference(slice1, slice2)
@@ -73,7 +71,6 @@ func TestDifferenceNoCommonElements(t *testing.T) {
 func TestDifferenceDuplicates(t *testing.T) {
 	slice1 := []string{"apple", "apple", "banana"}
 	slice2 := []string{"banana"}
-
 	expected := []string{"apple", "apple"}
 
 	result := difference(slice1, slice2)

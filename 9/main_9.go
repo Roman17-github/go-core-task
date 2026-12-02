@@ -4,7 +4,6 @@ import "fmt"
 
 func main() {
 	input := make(chan uint8)
-
 	output := pipeline(input)
 
 	go func() {
@@ -13,7 +12,6 @@ func main() {
 		for _, number := range numbers {
 			input <- number
 		}
-
 		close(input)
 	}()
 
